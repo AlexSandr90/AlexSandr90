@@ -1,7 +1,7 @@
 # Hi there, I'm Oleksandr Haitsuk 👋
 ### Full-Stack Engineer (React / Node.js / NestJS)
 
-Based in Dnipro, Ukraine. I specialize in building scalable web and mobile applications with a strong focus on robust backend architecture, clean code (SOLID), and automated testing pipelines.
+I specialize in building scalable web and mobile applications with a strong focus on robust backend architecture, clean code (SOLID), and automated testing pipelines.
 
 ---
 
