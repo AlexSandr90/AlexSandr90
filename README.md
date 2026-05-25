@@ -23,8 +23,8 @@ I am a Full-Stack Developer focused on building scalable backend architectures a
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=AlexSandr90&show_icons=true&theme=dark&count_private=true" alt="GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexSandr90&layout=compact&theme=dark" alt="Top Languages" height="150" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AlexSandr90&theme=dark" alt="GitHub Streak Stats" height="150" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AlexSandr90&theme=transparent" alt="Profile Summary" height="150" />
 </p>
 
 ---
